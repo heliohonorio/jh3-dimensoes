@@ -75,12 +75,11 @@ function switchView(view) {
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 // As configurações continuam acessíveis pela engrenagem, mas não ocupam a tela inicial.
+$('brand-home').addEventListener('click', () => switchView('home'));
 $('tab-settings').addEventListener('click', () =>
   switchView(activeView === 'settings' ? returnAfterSettings : 'settings'));
 $('setup-now').addEventListener('click', () => switchView('settings'));
 $('back-quote').addEventListener('click', () => switchView(returnAfterSettings));
-$('back-home').addEventListener('click', () => switchView('home'));
-$('import-back').addEventListener('click', () => switchView('home'));
 $('import-continue').addEventListener('click', () => {
   if (!$('import-continue').hidden) switchView('quote');
 });
