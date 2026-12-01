@@ -17,7 +17,7 @@
 <body>
 <header class="top">
  <div class="header-inner">
-  <div class="brand"><img src="./logo.webp" alt="" width="54" height="54"><div><strong>JH3 <span>DIMENSÕES</span></strong><small>Impressões 3D</small></div></div>
+  <button id="brand-home" class="brand" type="button" aria-label="Voltar para a Home" title="Voltar para a Home"><img src="./logo.webp" alt="" width="54" height="54"><span class="brand-copy"><strong>JH3 <span>DIMENSÕES</span></strong><small>Impressões 3D</small></span></button>
   <button id="tab-settings" type="button" class="settings-gear" aria-label="Configurar meus custos" title="Configurar meus custos" aria-controls="settings-view" aria-expanded="false">⚙</button>
  </div>
 </header>
@@ -38,7 +38,6 @@
 </section>
 
 <section id="import-view" class="import-screen" hidden aria-label="Importar projeto">
-  <button id="import-back" class="back-home" type="button">‹ Voltar ao início</button>
   <section class="stage-card stage-import" aria-labelledby="step-import">
     <div class="section-title"><span class="number">1</span><div><h2 id="step-import">Importar projeto</h2><p>Escolha um arquivo ou cole o link de um projeto.</p></div></div>
   <details class="expandable project-import" id="project-import" open>
@@ -61,7 +60,6 @@
 </section>
 
 <section id="quote-view" hidden>
-  <button id="back-home" class="back-home" type="button">‹ Voltar ao início</button>
   <div class="intro"><p class="eyebrow">NOVO ORÇAMENTO</p><h1>Dados da impressão</h1><p>Preencha as informações da peça e escolha quanto deseja ganhar.</p></div>
   <div id="imported-note" class="imported-note" hidden role="status"></div>
   <div class="new-quote-row">
